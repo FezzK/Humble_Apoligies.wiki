@@ -21,5 +21,5 @@
 ---
 **✨ 이용 안내**
 - [실행 가이드](guide/실행-가이드)
-- [시연 영상](guide/시연-영상)
+- [발표 자료](guide/시연-영상)
 - [포팅 메뉴얼](https://lab.ssafy.com/s10-final/S10P31A508/-/blob/main/exec/%ED%8F%AC%ED%8C%85_%EB%A9%94%EB%89%B4%EC%96%BC.md?ref_type=heads)
