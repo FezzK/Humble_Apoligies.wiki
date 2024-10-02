@@ -1,1 +1,1 @@
-심심한 사과 ERD 페이지입니다!
+![image](uploads/e05b33dcd75e65ae7e17d2363f70a374/image.png)
