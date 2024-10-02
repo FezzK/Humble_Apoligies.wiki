@@ -1,0 +1,1 @@
+![favicon](uploads/81f8b40809622dbd354a289e27a40cd9/favicon.ico)
