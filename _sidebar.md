@@ -1,4 +1,4 @@
-### <img src="docs/logo.png" width="35px"/> [심심한사과](home)
+###  <img src="uploads/logo.png" width="35px"/> [심심한 사과](home)
 **💡 문의**
 - 서울 실습코치 강지헌(@11gi_coach01)
 - 서울 실습코치 이종재(@11gi_coach11)
