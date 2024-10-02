@@ -1,1 +1,1 @@
-심심한 사과 메인 페이지 입니다!
+![logo](uploads/logo.png)
