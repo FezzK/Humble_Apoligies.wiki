@@ -1,6 +1,6 @@
 ###  <img src="uploads/81f8b40809622dbd354a289e27a40cd9/favicon.ico" width="35px"/> [심심한 사과](home)
 **💡 문의**
-- 서울 실습코치 강지헌(@11gi_coach01)
+- 서울 실습코치 강지헌(@wlgjs0458_2)
 - 서울 실습코치 이종재(@11gi_coach11)
 ---
 **💻 프로젝트 소개**
